@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #FAFAFA;
+    color: #333333;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .text-primary { color: #FFB84C; }
+  .bg-primary { background-color: #FFB84C; }
+  .text-accent { color: #FF8A00; }
+  .bg-accent { background-color: #FF8A00; }
+  .bg-secondary { background-color: #FFF3E0; }
+  .bg-dark { background-color: #333333; }
+  .text-dark { color: #333333; }
+  .bg-light { background-color: #FAFAFA; }
+}
